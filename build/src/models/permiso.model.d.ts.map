@@ -1,1 +1,0 @@
-{"version":3,"file":"permiso.model.d.ts","sourceRoot":"","sources":["../../../src/models/permiso.model.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,OAAO,EAAE,WAAW,EAAE,MAAM,gBAAgB,CAAC;AAE3D,MAAM,WAAW,OAAQ,SAAQ,OAAO;IACtC,cAAc,CAAC,EAAE,WAAW,EAAE,CAAC;CAChC;AAED,MAAM,WAAW,UAAW,SAAQ,WAAW;CAAG"}

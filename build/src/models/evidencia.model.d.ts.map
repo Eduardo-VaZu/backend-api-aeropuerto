@@ -1,1 +1,0 @@
-{"version":3,"file":"evidencia.model.d.ts","sourceRoot":"","sources":["../../../src/models/evidencia.model.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,SAAS,EAAE,MAAM,gBAAgB,CAAC;AAGhD,MAAM,WAAW,SAAU,SAAQ,SAAS;CAAG;AAG/C,MAAM,WAAW,kBAAkB;IAC/B,SAAS,EAAE,MAAM,CAAC;IAClB,WAAW,EAAE,MAAM,CAAC;IACpB,SAAS,EAAE,MAAM,CAAC;CACrB"}

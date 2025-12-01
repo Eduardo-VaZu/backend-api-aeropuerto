@@ -1,3 +1,0 @@
-export declare const createComentarioValidation: (import("express-validator").ValidationChain | ((req: import("express").Request, res: import("express").Response, next: import("express").NextFunction) => void | import("express").Response))[];
-export declare const updateComentarioValidation: (import("express-validator").ValidationChain | ((req: import("express").Request, res: import("express").Response, next: import("express").NextFunction) => void | import("express").Response))[];
-//# sourceMappingURL=comentarios.validation.d.ts.map

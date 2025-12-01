@@ -1,1 +1,0 @@
-{"version":3,"file":"pasajero.model.d.ts","sourceRoot":"","sources":["../../../src/models/pasajero.model.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,QAAQ,EAAE,MAAM,gBAAgB,CAAC;AAE/C,MAAM,WAAW,QAAS,SAAQ,QAAQ;CAAG;AAE7C,MAAM,MAAM,iBAAiB,GAAG,IAAI,CAAC,QAAQ,EAAE,aAAa,CAAC,CAAC;AAE9D,MAAM,MAAM,iBAAiB,GAAG,OAAO,CAAC,IAAI,CAAC,QAAQ,EAAE,aAAa,CAAC,CAAC,CAAC"}

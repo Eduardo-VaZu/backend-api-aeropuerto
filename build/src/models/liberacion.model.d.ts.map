@@ -1,1 +1,0 @@
-{"version":3,"file":"liberacion.model.d.ts","sourceRoot":"","sources":["../../../src/models/liberacion.model.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,iBAAiB,EAAE,MAAM,gBAAgB,CAAC;AAGxD,MAAM,WAAW,gBAAiB,SAAQ,iBAAiB;CAAG;AAI9D,MAAM,WAAW,mBAAmB;IAClC,SAAS,EAAE,MAAM,CAAC;IAClB,qBAAqB,CAAC,EAAE,MAAM,CAAC;CAChC"}
