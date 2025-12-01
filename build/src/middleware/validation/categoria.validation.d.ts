@@ -1,0 +1,3 @@
+export declare const createCategoriaValidation: (import("express-validator").ValidationChain | ((req: import("express").Request, res: import("express").Response, next: import("express").NextFunction) => void | import("express").Response))[];
+export declare const updateCategoriaValidation: (import("express-validator").ValidationChain | ((req: import("express").Request, res: import("express").Response, next: import("express").NextFunction) => void | import("express").Response))[];
+//# sourceMappingURL=categoria.validation.d.ts.map

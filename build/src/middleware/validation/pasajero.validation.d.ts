@@ -1,0 +1,3 @@
+export declare const createPasajeroValidation: (import("express-validator").ValidationChain | ((req: import("express").Request, res: import("express").Response, next: import("express").NextFunction) => void | import("express").Response))[];
+export declare const updatePasajeroValidation: (import("express-validator").ValidationChain | ((req: import("express").Request, res: import("express").Response, next: import("express").NextFunction) => void | import("express").Response))[];
+//# sourceMappingURL=pasajero.validation.d.ts.map

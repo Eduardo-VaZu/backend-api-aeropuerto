@@ -1,0 +1,3 @@
+export declare const createEstadoValidation: (import("express-validator").ValidationChain | ((req: import("express").Request, res: import("express").Response, next: import("express").NextFunction) => void | import("express").Response))[];
+export declare const updateEstadoValidation: (import("express-validator").ValidationChain | ((req: import("express").Request, res: import("express").Response, next: import("express").NextFunction) => void | import("express").Response))[];
+//# sourceMappingURL=estado.validation.d.ts.map
